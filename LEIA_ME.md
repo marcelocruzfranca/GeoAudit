@@ -1,5 +1,15 @@
 # GeoAudit Local 1.4.0 — interface Python das três camadas
 
+O estudo utilizou o [GeoAudit v1.4.0](https://github.com/marcelocruzfranca/GeoAudit/releases/tag/v1.4.0).
+
+Os [materiais suplementares para avaliação e reprodução dos resultados](./suplementos/) estão organizados em três pacotes:
+
+- **S1 — Resultados do experimento principal.** Partições, anotações por item, previsões, métricas e índice para conferência das tabelas do artigo.
+- **S2 — Testes das Camadas 1 e 2.** Entradas, scripts e saídas do teste geométrico sintético e da análise de sensibilidade dos alertas estatísticos.
+- **S3 — Busca complementar de D4 classe 0.** Inventários, critérios de triagem e evidências por feição em Louveira, Jundiaí e Campinas, com a conferência dos casos adjudicados no experimento principal.
+
+Para começar, abra a pasta [suplementos](./suplementos/) e escolha o pacote correspondente ao resultado que deseja conferir.
+
 Consulte `REVISAO_ORIENTADOR.md` para as correções de reprodutibilidade, os comandos de reexecução e as pendências científicas. A revisão atual está em `REVISAO_1_4.md`, com testes em `VALIDACAO_1_4.txt`. Python mínimo: 3.10. Os registros anteriores são históricos.
 
 Aplicativo de desktop com abas, processamento local, tabelas, prévia geométrica e exportação de evidências. Os três scripts v3 estão preservados na pasta `motores`; `laboratorio.py` integra sua execução. Não exige navegador nem servidor.
